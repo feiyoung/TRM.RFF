@@ -1,7 +1,7 @@
 Package: TRM.RFF
 Type: Package
 Title: Nonlinear Threshold Regression with Random Fourier Features
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: c(
     person(
       given = "Wei",
@@ -15,16 +15,17 @@ Description: Provides methods for estimation and inference in threshold
     Nonlinear regime boundaries are approximated using random Fourier
     features, enabling scalable estimation in settings with multiple
     threshold variables. The package implements smoothed first-stage
-    boundary estimation, hard-regime regression refitting, and
+    boundary estimation, boundary-trimmed least squares, and
     heteroskedasticity- and autocorrelation-consistent inference for
     structural regression coefficients. It also provides tools for
-    simulation, regime classification, and model summarization.
+    simulation, regime classification, and testing for regime existence via a dependent wild bootstrap.
 Imports:
     stats,
-    sandwich,
+    withr,
     future,
     future.apply
 License: GPL (>= 3)
 Encoding: UTF-8
-LazyData: true
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
 Config/roxygen2/version: 8.0.0
